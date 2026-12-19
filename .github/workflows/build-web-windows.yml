@@ -52,7 +52,7 @@ jobs:
 
       - name: Create zip archive
         run: |
-          zip croc-web-windows-amd64.zip croc-web.exe LICENSE THIRD_PARTY_NOTICES.md
+          zip croc-web-windows-amd64.zip croc-web.exe croc-launcher.bat LICENSE THIRD_PARTY_NOTICES.md
 
       - name: Upload artifact
         uses: actions/upload-artifact@v7
