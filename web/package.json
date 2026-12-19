@@ -22,7 +22,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
     "@noble/curves": "2.5.0",
     "@noble/hashes": "2.5.0",
     "@schollz/pqpake": "git+https://github.com/schollz/pqpake.git#6a12240e01a387c19f5273bb9efb6bf6c7883bd0",
