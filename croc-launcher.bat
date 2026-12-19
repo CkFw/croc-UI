@@ -28,8 +28,8 @@ start "croc-web" /min "%CROC_WEB%"
 REM Wait a moment for server to start
 timeout /t 2 /nobreak >nul
 
-REM Open browser
-start "" "http://localhost:9009"
+REM Open browser (croc-web default port is 9014)
+start "" "http://localhost:9014"
 
 echo.
 echo   croc-web is running!
